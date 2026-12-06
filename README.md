@@ -104,25 +104,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Abdullah-Kamran24&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdullah-Kamran24&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Abdullah-Kamran24&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
-
-## 🔥 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abdullah-Kamran24&theme=tokyo-night&hide_border=true" alt="Activity Graph"/>
-</p>
-
----
-
 ## 📜 Certifications
 
 - 🤖 **Machine Learning** (Mar 2026)
