@@ -36,7 +36,7 @@
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| 🧠 **Cyberbullying Detection in Pashto** *(FYP, in progress)* | Context-aware detection for Pashto and Romanized Pashto using YouTube comment threads, fine-tuned XLM-RoBERTa | Python · XLM-RoBERTa · YouTube Data API |
+| 🧠 **Cyberbullying Detection in Pashto** *github.com/Mahadkhan221/pashto-cyberbullying-detection(FYP, in progress)* | Context-aware detection for Pashto and Romanized Pashto using YouTube comment threads, fine-tuned XLM-RoBERTa | Python · XLM-RoBERTa · YouTube Data API |
 | 🎓 [**Smart FYP Management System**](https://github.com/Abdullah-Kamran24/Smart-Final-Year-Project-FYP-Management-System) | End-to-end platform for 200+ users to manage FYP proposals, evaluations and grading with role-based dashboards | ASP.NET Core 8 · React 18 · SQL Server · EF Core |
 | 🪑 [**Examatrix – AI Exam Seating Planner**](https://github.com/Abdullah-Kamran24/AI-Examination-Seating-Planner-Examatrix) | Seating plans via simulated annealing, KNN risk detection and OCR-based roster import | Python · Flask · React · EasyOCR · OpenCV |
 | 🔍 [**Fake Financial Screenshot Detection**](https://github.com/Abdullah-Kamran24/Fake-Financial-Screenshot-Detection-System) | Forensic tool combining OCR validation with image-forgery analysis to flag tampered screenshots | Python · Flask · OpenCV · Tesseract |
