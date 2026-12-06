@@ -7,10 +7,6 @@
   <a href="https://github.com/Abdullah-Kamran24?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Abdullah-Kamran24&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/>
-</p>
-
 ---
 
 ## 🙋‍♂️ About Me
